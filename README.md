@@ -84,7 +84,7 @@ daily_driver: Arch Linux | Docker | IntelliJ
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Suj018300&theme=tokyo-night&hide_border=true&area=true" alt="Sujal's GitHub Activity Graph" />
 </p>  -->
 
-Work in progress...
+Work in progress..
 
 <!-- <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=120&section=footer" alt="Footer" />
